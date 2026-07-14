@@ -1,0 +1,20 @@
+Entidad: Petición
+
+Campos principales:
+id
+título
+descripción
+fecha
+estado
+
+Propósito: Almacenar la información de cada petición creada por los ciudadanos.
+
+Entidad: Apoyo
+
+Campos principales:
+id
+petición_id
+usuario
+fecha
+
+Propósito: Registrar los apoyos que recibe cada petición y llevar el conteo de participantes.

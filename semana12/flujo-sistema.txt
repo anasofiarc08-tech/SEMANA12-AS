@@ -1,0 +1,6 @@
+Flujo del sistema:
+1. Un ciudadano busca una petición utilizando el buscador de la plataforma.
+2. El sistema muestra las peticiones relacionadas con la búsqueda.
+3. El ciudadano selecciona una petición y lee toda la información.
+4. Decide apoyar la petición y el sistema registra el apoyo en la base de datos.
+5. El contador de apoyos se actualiza automáticamente y la petición muestra el nuevo total.

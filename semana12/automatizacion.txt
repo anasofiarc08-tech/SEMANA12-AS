@@ -1,0 +1,5 @@
+Evento: Una petición recibe un nuevo apoyo.
+
+Mensaje: "Se registró un nuevo apoyo para la petición. Revisa el progreso en la plataforma."
+
+Información que no debe enviarse por seguridad: Números de identificación, teléfonos, direcciones, correos electrónicos, contraseñas y cualquier otro dato personal o sensible.
